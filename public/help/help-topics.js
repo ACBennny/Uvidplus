@@ -53,7 +53,7 @@ let pplr_tpc_arr =
             a. Select the provider you wish to use.
             <br>
             b. You'll be redirected to the provider's page. Over there, you'll need to reauthenticate and permit Uvid+ to connect to your
-            account. This enables Uvidplus to see details like the name, email, and display pitcure associated with your email provider.
+            account. This enables Uvidplus to see details like the name, email, and display picture associated with your email provider.
             <br>
             c. After granting the necessary permissions, you'll be automatically taken back to our page. 
             You should automatically be taken to the next step upon arrival. However, if you see an Email Verification request,
@@ -118,7 +118,7 @@ let pplr_tpc_arr =
             If a user created an account using "<u>Email/Password</u>", the user will be required to verify the email address used to create the account.
             <br>
             When account creation is complete, a verification email is sent to the registered email. The user should check their inbox 
-            (including spam) and follow the instrustions outlined there. 
+            (including spam) and follow the instructions outlined there. 
             <br><br>
             After doing this, the user may return back to the Uvid+ page and hit the <u>"continue"</u> button on the screen to proceed with
             their account setup.
